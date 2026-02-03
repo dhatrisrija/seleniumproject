@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Surefire suite]" verbose="0">
+  <test thread-count="5" name="Surefire test(failed)" verbose="0">
+    <classes>
+      <class name="TestngProgram.AmazonTests">
+        <methods>
+          <include name="end"/>
+          <include name="verifyProductNavigation"/>
+          <include name="setup"/>
+          <include name="verifyProductSearch"/>
+          <include name="addProductToCart"/>
+        </methods>
+      </class> <!-- TestngProgram.AmazonTests -->
+      <class name="TestngProgram.FirstTest">
+        <methods>
+          <include name="am"/>
+          <include name="test1"/>
+          <include name="bm"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="at"/>
+          <include name="ac"/>
+          <include name="bt"/>
+          <include name="as"/>
+          <include name="test2"/>
+        </methods>
+      </class> <!-- TestngProgram.FirstTest -->
+    </classes>
+  </test> <!-- Surefire test(failed) -->
+</suite> <!-- Failed suite [Surefire suite] -->

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [MySuite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="MyTest(failed)">
+    <parameter name="v1" value="selenium"/>
+    <classes>
+      <class name="TestngProgram.Sample">
+        <methods>
+          <include name="search"/>
+          <include name="lanchGoogle"/>
+          <include name="closeBrowser"/>
+          <include name="openBrowser"/>
+        </methods>
+      </class> <!-- TestngProgram.Sample -->
+      <class name="TestngProgram.FirstTest">
+        <methods>
+          <include name="am"/>
+          <include name="test1"/>
+          <include name="bm"/>
+          <include name="bc"/>
+          <include name="bs"/>
+          <include name="at"/>
+          <include name="test2"/>
+          <include name="ac"/>
+          <include name="bt"/>
+          <include name="as"/>
+        </methods>
+      </class> <!-- TestngProgram.FirstTest -->
+    </classes>
+  </test> <!-- MyTest(failed) -->
+</suite> <!-- Failed suite [MySuite] -->
